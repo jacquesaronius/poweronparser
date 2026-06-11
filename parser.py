@@ -72,7 +72,7 @@ class PowerOnParser:
     
 def parse_args():
     parser = ArgumentParser(
-        description="PowerOn (RepGen) Lexical Parser Engine for .spec/.rep Files",
+        description="PowerOn Lexical Parser Engine for .spec Files",
         formatter_class=RawDescriptionHelpFormatter
     )
 
